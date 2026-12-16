@@ -1,25 +1,4 @@
-esphome:
-  name: arrosage
-  friendly_name: Arrosage
 
-esp32:
-  board: esp32dev
-
-logger:
-
-api:
-  encryption:
-    key: "GARDE_TA_CLE_GENEREE"
-
-ota:
-  - platform: esphome
-    password: "GARDE_TON_MOT_DE_PASSE_GENERE"
-
-wifi:
-  ssid: !secret wifi_ssid
-  password: !secret wifi_password
-
-# ---------- À PARTIR D'ICI : ce que tu ajoutes ----------
 
 switch:
   - platform: gpio
